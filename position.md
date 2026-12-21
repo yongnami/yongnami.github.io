@@ -26,7 +26,7 @@ redirect_from: /cv/
   </div></div>
 </div>
 
-<h2 class="section">Industry Experience · Samsung Electronics</h2>
+<h2 class="section">Industry Experience</h2>
 <div class="timeline">
   <div class="row"><span class="when">2025–2026<br>2019–2020</span><div><strong>Marketing Team</strong>, Samsung Electronics HQ (Suwon)
     <div class="sub">CRM strategy for flagship smartphones (e.g., Galaxy S26)</div></div></div>
