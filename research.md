@@ -1,12 +1,11 @@
 ---
 layout: default
-title: Research
+title: Research Interest
+permalink: /research/
 ---
 <p class="lead research-question">How does AI reshape human behavior, information environments, and markets?</p>
-<h2 class="section">Why This Research</h2>
-<p>My interest in this field grew out of my own career. Before pursuing an academic path, I spent more than a decade at Samsung Electronics, moving from system software engineering into big data and data-driven marketing. There I gained firsthand experience in leveraging big data, customer insights, and analytics to inform marketing strategies and business decisions. I also saw how quickly new technologies change what consumers see and choose, and how differently industry and academia approach the same questions. That experience continues to drive my research, particularly my interest in how emerging technologies reshape consumer behavior, organizational strategies, and market competition.</p>
-<p>My research is therefore shaped by an interdisciplinary perspective that combines academic inquiry in communication and media psychology with practical experience in data-driven marketing and customer analytics.</p>
-<p>Ultimately, my research aims to advance a human-centered understanding of AI while connecting theoretical insights with real-world challenges. By bringing together communication theory, computational research methods, and industry-informed perspectives, I seek to understand not only how AI changes the way people communicate and make decisions, but also how it transforms the ways organizations compete, communicate, and engage with consumers. This work is organized around three connected areas.</p>
+<p>My research examines how artificial intelligence transforms human communication, information environments, and market dynamics. I investigate how people perceive and trust generative AI, how algorithmic systems reproduce and shape social biases, and how AI-mediated platforms influence information visibility, product recommendations, and consumer decision-making.</p>
+<p>Bridging communication research, computational methods, and data-driven marketing, my work seeks to understand the societal and market implications of emerging AI technologies. Drawing on both academic inquiry and industry experience in data-driven marketing and customer analytics, I aim to connect theoretical insights with real-world challenges in the evolving AI ecosystem.</p>
 
 {% for area in site.data.research %}
 <section class="area" id="area-{{ area.number }}">

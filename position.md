@@ -1,6 +1,7 @@
 ---
 layout: default
-title: CV
+title: Position
+redirect_from: /cv/
 ---
 <p class="lead"><strong>Engineer turned communication scholar, bridging industry and academia.</strong><br>
 10+ years at Samsung spanning software engineering, big data, and marketing, now researching trust in human-AI interaction.</p>

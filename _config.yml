@@ -27,14 +27,14 @@ cv_pdf: ""          # e.g. /assets/cv.pdf
 nav:
   - title: About
     url: /
+  - title: Research Interest
+    url: /research/
   - title: Publications
     url: /publications/
-  - title: Research
-    url: /research/
   - title: Teaching
     url: /teaching/
-  - title: CV
-    url: /cv/
+  - title: Position
+    url: /position/
 
 # Build settings (no need to change)
 url: "https://yongnami.github.io"
@@ -44,4 +44,5 @@ permalink: pretty
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
+  - jekyll-redirect-from
 exclude: [Gemfile, Gemfile.lock, vendor, README.md]

@@ -11,7 +11,7 @@ A lightweight Jekyll site that GitHub Pages builds automatically. No extra tools
 | Publications (journals, proceedings, presentations) | `_data/publications.yml` |
 | Research projects | `_data/research.yml` |
 | Teaching | `teaching.md` |
-| CV (education, experience) | `cv.md` |
+| Position (education, experience) | `position.md` |
 | Colors / fonts | `assets/css/main.css` |
 
 To add a paper, open `_data/publications.yml`, click the pencil icon, copy one entry,
