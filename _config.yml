@@ -1,0 +1,46 @@
+# ============================================================
+#  Site settings — edit these values to update your profile
+# ============================================================
+title: Yongnam Jung
+name: Yongnam Jung
+name_ko: ""        # e.g. Korean name, shown under your English name
+position: Assistant Professor
+affiliation: Soongsil University
+affiliation_url: https://www.ssu.ac.kr
+description: >-
+  Yongnam Jung, Assistant Professor at Soongsil University. Research on
+  human-AI interaction, communication technology, and digital marketing.
+
+# Profile photo: put a square image at assets/img/profile.jpg and set the path.
+# Leave empty to show initials instead.
+photo: ""
+
+# Contact & profile links (leave a value empty to hide it)
+email: ""
+google_scholar: ""
+orcid: ""
+linkedin: ""
+cv_pdf: ""          # e.g. /assets/cv.pdf
+
+# Top navigation
+nav:
+  - title: About
+    url: /
+  - title: Publications
+    url: /publications/
+  - title: Research
+    url: /research/
+  - title: Teaching
+    url: /teaching/
+  - title: CV
+    url: /cv/
+
+# Build settings (no need to change)
+url: "https://yongnami.github.io"
+baseurl: ""
+markdown: kramdown
+permalink: pretty
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+exclude: [Gemfile, Gemfile.lock, vendor, README.md]

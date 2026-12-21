@@ -1,0 +1,136 @@
+# ============================================================
+#  Publications — add a new entry at the top of the right list.
+#  Wrap your own name in ** ** to bold it.
+#  Fields: authors, year, title, venue, doi (without https://doi.org/),
+#          url (any other link), pdf (/assets/papers/xxx.pdf), tag (e.g. SSCI)
+# ============================================================
+
+journals:
+  - authors: "Bao, J. A., & **Jung, Y.**"
+    year: 2026
+    title: "Showing vs. telling before-after health change: Persuasive effects of gain/loss framing in morphing visuals and bite-sized text on social media via emotional responses"
+    venue: "*Journal of Health Communication*"
+    doi: "10.1080/10810730.2026.2718303"
+    tag: SSCI
+  - authors: "**Jung, Y.**"
+    year: 2026
+    title: "Flagged but fooled? Rethinking misinformation inoculation on short-form video apps"
+    venue: "*Cyberpsychology, Behavior, and Social Networking*"
+    doi: "10.1177/21522715261432858"
+    tag: SSCI
+  - authors: "Bao, J. A., **Jung, Y.**, & Sundar, S. S."
+    year: 2026
+    title: "Are you fooled by interactivity: The effects of interactivity on privacy disclosure"
+    venue: "*Behaviour & Information Technology*"
+    doi: "10.1080/0144929X.2025.2545312"
+    tag: SSCI
+  - authors: "**Jung, Y.**, Bao, J. A., Norman, M. L. P., & Sundar, S. S."
+    year: 2025
+    title: "Privacy concerns in mobile technology: Can interactivity reduce friction?"
+    venue: "*Computers in Human Behavior, 162*, 108421"
+    doi: "10.1016/j.chb.2024.108421"
+    tag: SSCI
+  - authors: "Buckley, C., Norman, M., Troy, C., Yang, Y., Bao, J. A., Overton, H., & **Jung, Y.**"
+    year: 2025
+    title: "AI disclosure in strategic CSR communication: Examining the impact of narratives, source labels, message transparency, and organizational perceptions on behavioral intentions"
+    venue: "*International Journal of Strategic Communication*"
+    doi: "10.1080/1553118X.2025.2514276"
+
+proceedings:
+  - authors: "**Jung, Y.**, & Govindarazan, K."
+    year: 2026
+    title: "Shopping smarter with AI? Evaluating generative AI platforms' accuracy in providing promotional information during smartphone launches"
+    venue: "*Extended Abstracts of the 2026 CHI Conference on Human Factors in Computing Systems (CHI EA '26)*, 1–8"
+    doi: "10.1145/3772363.3798763"
+    tag: CHI
+  - authors: "**Jung, Y.**, Hua, P., Bao, J. A., & Sundar, S. S."
+    year: 2025
+    title: "AI-generated or AI-modified? User reactions to labeling AI use in social media posts"
+    venue: "*Extended Abstracts of the 2025 CHI Conference on Human Factors in Computing Systems*, No. 57, 1–7"
+    doi: "10.1145/3706599.3720264"
+    tag: CHI
+  - authors: "Jang, E., Lee, H. M., Lee, S., **Jung, Y.**, & Sundar, S. S."
+    year: 2025
+    title: "Too good to be false: How photorealism promotes susceptibility to misinformation"
+    venue: "*Extended Abstracts of the CHI Conference on Human Factors in Computing Systems*, 1–8"
+    doi: "10.1145/3706599.3719796"
+    tag: CHI
+  - authors: "**Jung, Y.**, Chen, C., Jang, E., & Sundar, S. S."
+    year: 2024
+    title: "Do we trust ChatGPT as much as Google Search and Wikipedia?"
+    venue: "*Extended Abstracts of the CHI Conference on Human Factors in Computing Systems*, 1–9"
+    doi: "10.1145/3613905.3650862"
+    tag: CHI
+  - authors: "**Jung, Y.**"
+    year: 2023
+    title: "Not to be deceived? Timing matters: Trustworthy online review design"
+    venue: "*Extended Abstracts of the 2023 CHI Conference on Human Factors in Computing Systems*, 1–7"
+    doi: "10.1145/3544549.3583952"
+    tag: CHI
+  - authors: "**Jung, Y.**, Bao, J., & Sundar, S. S."
+    year: 2023
+    title: "Motivation vs. privacy concerns in health interface: How does interactivity play a role?"
+    venue: "*Intelligent Data-Driven Health Interface Workshop, CHI Conference on Human Factors in Computing Systems*"
+    url: "https://iddhi2022.create.aau.dk/?page_id=53"
+
+presentations:
+  - authors: "**Jung, Y.**, & Sundar, S. S."
+    year: "2026, August"
+    title: "Trust in AI summary of user-generated content: The case of AI-generated paraphrasing of reviews on e-commerce sites"
+    venue: "Association for Education in Journalism and Mass Communication (AEJMC), New Orleans, LA"
+  - authors: "Bao, J. A., **Jung, Y.**, Bellur, S., & Sundar, S. S."
+    year: "2026, August"
+    title: "Are AI decisions driven by emotions? Replicating affect-driven bias in large language models"
+    venue: "Association for Education in Journalism and Mass Communication (AEJMC), New Orleans, LA"
+  - authors: "Lee, S., Liao, M., & **Jung, Y.**"
+    year: "2026, June"
+    title: "Empowering the cynical consumer: The role of ad customization in privacy protection and ad engagement"
+    venue: "International Conference on Research in Advertising (ICORIA), Barcelona, Spain"
+  - authors: "**Jung, Y.**, Hua, P., & Bao, J. A."
+    year: "2025, June"
+    title: "Do virtual influencers' life shares give you the creeps?: Exploring the impact of identity disclosure and product type (hedonic vs. utilitarian) on consumer perceptions and advertising effectiveness"
+    venue: "International Communication Association (ICA), Denver, CO"
+  - authors: "Heo, Y., Zhang, B., Bao, J. A., Liu, Y., & **Jung, Y.**"
+    year: "2025, June"
+    title: "Real or reel? The impact of AI on consumer behavior of fashion advertising"
+    venue: "International Communication Association (ICA), Denver, CO"
+  - authors: "Buckley, C., Norman, M., Troy, C., Yang, Y., Bao, J. A., Overton, H., & **Jung, Y.**"
+    year: "2024, August"
+    title: "Storytelling, AI, and transparency in public relations for social change [Poster]"
+    venue: "Association for Education in Journalism and Mass Communication (AEJMC), Philadelphia, PA"
+  - authors: "Bao, J. A., & **Jung, Y.**"
+    year: "2024, June"
+    title: "Social media body changes as frames: Visual modality effects on appraisals, emotions, and physical exercise intentions"
+    venue: "International Communication Association (ICA), Gold Coast, Australia"
+  - authors: "**Jung, Y.**+, Bao, J. A.+, & Sundar, S. S."
+    year: "2023, August"
+    title: "Online privacy-disclosure paradox? How interactivity affects user perception [Poster]"
+    venue: "Association for Education in Journalism and Mass Communication (AEJMC), Washington, D.C."
+  - authors: "**Jung, Y.**+, Bao, J. A.+, Norman, M., & Sundar, S. S."
+    year: "2023, May"
+    title: "Privacy concerns in mobile technology: Can interactivity reduce friction?"
+    venue: "International Communication Association (ICA), Toronto, Canada"
+  - authors: "**Jung, Y.**, & Sundar, S. S."
+    year: "2023, May"
+    title: "Bandwagon effects of online reviews: Are source bandwagons more credible than message bandwagons?"
+    venue: "International Communication Association (ICA), Toronto, Canada"
+  - authors: "Lee, S., **Jung, Y.**, & Sundar, S. S."
+    year: "2023, May"
+    title: "Online ads that follow us from site to site: Are they persuasive or merely annoying?"
+    venue: "International Communication Association (ICA), Toronto, Canada"
+  - authors: "**Jung, Y.**"
+    year: "2023, April"
+    title: "Not to be deceived? Timing matters: Trustworthy online review design [Student Research Competition]"
+    venue: "CHI Conference on Human Factors in Computing Systems (CHI), Hamburg, Germany"
+  - authors: "**Jung, Y.**, Bao, J. A., & Sundar, S. S."
+    year: "2023, April"
+    title: "Motivation vs. privacy concerns in health interface: How does interactivity play a role? [Workshop]"
+    venue: "CHI Conference on Human Factors in Computing Systems (CHI), Hamburg, Germany"
+  - authors: "Medina, L. C., Durotoye, T. C., & **Jung, Y.**"
+    year: "2022, August"
+    title: "Have we got news for you: Exemplification in social media news posts [Poster]"
+    venue: "Association for Education in Journalism and Mass Communication (AEJMC), Detroit, MI"
+  - authors: "**Jung, Y.**"
+    year: "2022, March"
+    title: "Do we trust the review or reviewers? Unpacking the relationship between review credibility and reviewer credibility in online commerce"
+    venue: "Midwinter Association for Education in Journalism and Mass Communication (Midwinter AEJMC), Online"

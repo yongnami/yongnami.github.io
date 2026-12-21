@@ -1,0 +1,14 @@
+<li class="pub">
+  <div class="pub-main">
+    <span class="pub-authors">{{ include.p.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span>
+    <span class="pub-year">({{ include.p.year }}).</span>
+    {% assign last = include.p.title | slice: -1 %}<span class="pub-title">{{ include.p.title }}{% unless last == "?" or last == "!" %}.{% endunless %}</span>
+    <span class="pub-venue">{{ include.p.venue | markdownify | remove: '<p>' | remove: '</p>' | strip }}.</span>
+  </div>
+  <div class="pub-meta">
+    {% if include.p.tag %}<span class="badge">{{ include.p.tag }}</span>{% endif %}
+    {% if include.p.doi %}<a class="pub-link" href="https://doi.org/{{ include.p.doi }}">DOI</a>{% endif %}
+    {% if include.p.url %}<a class="pub-link" href="{{ include.p.url }}">Link</a>{% endif %}
+    {% if include.p.pdf %}<a class="pub-link" href="{{ include.p.pdf | relative_url }}">PDF</a>{% endif %}
+  </div>
+</li>

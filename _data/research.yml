@@ -1,0 +1,12 @@
+# Research projects, grouped by theme. Add or remove items freely.
+- theme: Human-AI Interaction
+  summary: How people evaluate, trust, and engage with content and answers produced by AI systems.
+  projects:
+    - name: LLM Creativity
+    - name: LLM Bias
+    - name: AI News Engagement
+- theme: Consumer Psychology
+  summary: How AI-powered tools reshape consumer information search, persuasion, and decision making.
+  projects:
+    - name: AEO (Answer Engine Optimization)
+    - name: LLM Accuracy in Consumer User Journey
