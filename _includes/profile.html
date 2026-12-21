@@ -7,6 +7,7 @@
   <h1 class="profile-name">{{ site.name }}</h1>
   {% if site.name_ko != "" %}<p class="profile-name-ko">{{ site.name_ko }}</p>{% endif %}
   <p class="profile-role">{{ site.position }}<br>
+    {% if site.department %}{{ site.department }}<br>{% endif %}
     <a href="{{ site.affiliation_url }}">{{ site.affiliation }}</a></p>
   {% if site.tagline %}<p class="profile-tagline">{{ site.tagline }}</p>{% endif %}
   <ul class="profile-links">

@@ -8,7 +8,7 @@ redirect_from: /cv/
 
 <h2 class="section">Academic Appointment</h2>
 <div class="timeline">
-  <div class="row"><span class="when">2026–</span><div><strong>Assistant Professor</strong>, Soongsil University</div></div>
+  <div class="row"><span class="when">2026–</span><div><strong>Assistant Professor</strong>, Department of Journalism, Public Relations, and Advertising, Soongsil University</div></div>
 </div>
 
 <h2 class="section">Education</h2>
