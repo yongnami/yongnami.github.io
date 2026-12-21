@@ -18,9 +18,9 @@ photo: ""
 
 # Contact & profile links (leave a value empty to hide it)
 email: ""
-google_scholar: ""
+google_scholar: "https://scholar.google.com/citations?user=cTBhLfwAAAAJ&hl=en"
 orcid: ""
-linkedin: ""
+linkedin: "https://www.linkedin.com/in/ireneyongnamjung"
 cv_pdf: ""          # e.g. /assets/cv.pdf
 
 # Top navigation
