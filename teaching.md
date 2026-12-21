@@ -22,7 +22,10 @@ lang: ko
   </div>
 </div>
 
-<h3 class="sub-section">Student Team Projects 2026</h3>
+<details class="group">
+<summary><span>Student Team Projects 2026</span><span class="count">6 projects</span></summary>
+<div class="group-body">
+
 
 <details class="project">
 <summary><span class="emoji">🔍</span><span><strong>온라인 쇼핑 플랫폼 리뷰 조작에 대한 인지와 소비자의 구매 의도</strong><br><em>Awareness of Review Manipulation on Online Shopping Platforms and Consumer Purchase Intention</em></span></summary>
@@ -73,6 +76,8 @@ lang: ko
 <p>본 연구는 SNS 속 반복적인 외모 이미지 노출과 필터 중심의 시각 문화가 외모 기준 형성과 자기 인식 변화와 관련될 가능성을 보여준다. 또한 AI 기반 이미지 생성 기술이 확산되는 환경에서 건강한 디지털 외모 인식 체계와 비판적 미디어 리터러시 교육의 필요성을 시사한다.</p>
 <figure class="shot"><a href="{{ '/assets/img/teaching/mc_appearance.png' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/img/teaching/mc_appearance.png' | relative_url }}" alt="연구목적 · Research Purpose" loading="lazy"></a><figcaption>연구목적 · Research Purpose</figcaption></figure>
 </details>
+</div>
+</details>
 </section>
 
 <section class="course">
@@ -94,7 +99,10 @@ lang: ko
 </div>
 
 
-<h3 class="sub-section">Student Team Projects 2026</h3>
+<details class="group">
+<summary><span>Student Team Projects 2026</span><span class="count">2 projects</span></summary>
+<div class="group-body">
+
 <details class="project">
 <summary><span class="emoji">🎬</span><span><strong>Sparkle Zero Launch Video Ads</strong> <span class="team">Team Group BY I</span><br><em>A/B test: Brand Studio ad vs. Creator-style ad</em></span></summary>
 <figure class="shot"><a href="{{ '/assets/img/teaching/mda_sparkle_1.png' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/img/teaching/mda_sparkle_1.png' | relative_url }}" alt="Team project slide" loading="lazy"></a></figure>
@@ -105,5 +113,7 @@ lang: ko
 <summary><span class="emoji">📲</span><span><strong>Daily Closet Push Message Test</strong> <span class="team">Team EXQL</span><br><em>A/B test: Coupon vs. Free Shipping</em></span></summary>
 <figure class="shot"><a href="{{ '/assets/img/teaching/mda_closet_1.png' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/img/teaching/mda_closet_1.png' | relative_url }}" alt="Team project slide" loading="lazy"></a></figure>
 <figure class="shot"><a href="{{ '/assets/img/teaching/mda_closet_2.png' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/img/teaching/mda_closet_2.png' | relative_url }}" alt="Team project slide" loading="lazy"></a></figure>
+</details>
+</div>
 </details>
 </section>

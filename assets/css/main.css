@@ -96,6 +96,14 @@ h2.section .en{font-family:var(--sans);font-size:.95rem;font-weight:400;color:va
 .course-grid p,.course-grid ul{margin:0 0 8px}
 .course-grid ul{padding-left:1.2em}
 .en-body{font-size:.95rem}
+details.group{margin:32px 0 0;border-top:1px solid var(--line)}
+details.group>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:12px;padding:16px 0;font-weight:600;font-size:1rem}
+details.group>summary::-webkit-details-marker{display:none}
+details.group>summary::before{content:"";width:8px;height:8px;border-right:2px solid var(--accent);border-bottom:2px solid var(--accent);transform:rotate(-45deg);transition:transform .15s;margin:0 4px}
+details.group[open]>summary::before{transform:rotate(45deg)}
+details.group>summary .count{font-size:.8rem;font-weight:500;color:var(--muted)}
+details.group>summary:hover{color:var(--accent)}
+.group-body{padding-bottom:8px}
 details.project{border:1px solid var(--line);border-radius:10px;margin:0 0 10px;background:#fff}
 details.project summary{cursor:pointer;list-style:none;display:flex;gap:12px;padding:14px 18px;line-height:1.5}
 details.project summary::-webkit-details-marker{display:none}
