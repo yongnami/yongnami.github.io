@@ -28,12 +28,14 @@ redirect_from: /cv/
 
 <h2 class="section">Industry Experience · Samsung Electronics</h2>
 <div class="timeline">
-  <div class="row"><span class="when">2025–2026</span><div>MX Division, Marketing Team</div></div>
-  <div class="row"><span class="when">2019–2020</span><div>Mobile Division, Marketing Team</div></div>
-  <div class="row"><span class="when">2018–2019</span><div>Samsung Electronics America (NJ/NYC), Corporate Marketing Team</div></div>
-  <div class="row"><span class="when">2016–2018</span><div>Mobile Division, Big Data Team</div></div>
-  <div class="row"><span class="when">2012–2013</span><div>Mobile Division, Technology Alliance Group</div></div>
-  <div class="row"><span class="when">2006–2011</span><div>Mobile Division, System Software Engineering for Smartphones</div></div>
+  <div class="row"><span class="when">2025–2026</span><div><strong>Marketing Team</strong>
+    <div class="sub">CRM strategy for the Galaxy S26 launch</div></div></div>
+  <div class="row"><span class="when">2019–2020</span><div><strong>Marketing Team</strong></div></div>
+  <div class="row"><span class="when">2018–2019</span><div><strong>Corporate Marketing Team</strong>, Samsung Electronics America (NJ/NYC)</div></div>
+  <div class="row"><span class="when">2016–2018</span><div><strong>Big Data Team</strong> · Big Data Analyst</div></div>
+  <div class="row"><span class="when">2012–2013</span><div><strong>Technology Alliance Group</strong></div></div>
+  <div class="row"><span class="when">2006–2011</span><div><strong>System Software Engineer</strong>
+    <div class="sub">System software development for smartphones</div></div></div>
 </div>
 
 {% if site.cv_pdf != "" %}<p><a class="more" href="{{ site.cv_pdf | relative_url }}">Download full CV (PDF) →</a></p>{% endif %}
