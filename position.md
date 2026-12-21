@@ -18,8 +18,12 @@ redirect_from: /cv/
     <div class="sub">Dissertation: <em>Trust in AI Summary of User-Generated Content: The Case of AI-Generated Paraphrasing of Reviews on E-Commerce Sites</em></div>
     <div class="sub">Advisor: Dr. S. Shyam Sundar · Committee: Dr. Fuyuan Shen, Dr. Frank Dardis, Dr. James Dillard</div>
   </div></div>
-  <div class="row"><span class="when">2015</span><div><strong>M.A., Advertising &amp; Public Relations</strong>, University of Texas at Austin, Austin, TX</div></div>
-  <div class="row"><span class="when"></span><div><strong>B.S. in Engineering, Information Electronics Engineering</strong>, Ewha Womans University, Seoul, Korea</div></div>
+  <div class="row"><span class="when">2015</span><div><strong>M.A., Advertising &amp; Public Relations</strong>, University of Texas at Austin, Austin, TX
+    <div class="sub">Master's thesis completed as an independent study at the LBJ School of Public Affairs, supervised by Dr. Jay Zarnikau</div>
+  </div></div>
+  <div class="row"><span class="when"></span><div><strong>B.S. in Engineering, Information Electronics Engineering</strong>, Ewha Womans University, Seoul, Korea
+    <div class="sub">Advisor: Dr. Hyesook Lim</div>
+  </div></div>
 </div>
 
 <h2 class="section">Industry Experience · Samsung Electronics</h2>
