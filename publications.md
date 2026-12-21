@@ -2,7 +2,6 @@
 layout: default
 title: Publications
 ---
-<p class="lead">Bold indicates Yongnam Jung. + indicates equal contribution.</p>
 
 <h2 class="section">Peer-Reviewed Journal Articles</h2>
 <ol class="pubs numbered" reversed>
