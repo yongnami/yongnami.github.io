@@ -6,6 +6,11 @@
 # ============================================================
 
 journals:
+  - authors: "Lee, S., **Jung, Y.**, & Sundar, S. S."
+    year: 2026
+    title: "Online ads that follow us from site to site: Are they persuasive or merely annoying?"
+    venue: "*Journal of Current Issues & Research in Advertising*, 1–26"
+    doi: "10.1080/10641734.2026.2737416"
   - authors: "Bao, J. A., & **Jung, Y.**"
     year: 2026
     title: "Showing vs. telling before-after health change: Persuasive effects of gain/loss framing in morphing visuals and bite-sized text on social media via emotional responses"
