@@ -16,9 +16,9 @@
   projects:
     - name: LLM Creativity
   selected:
+    - "Privacy Concerns in Mobile Technology: Can Interactivity Reduce Friction? (Computers in Human Behavior, 2025)"
     - "Do We Trust ChatGPT as much as Google Search and Wikipedia? (CHI EA 2024)"
     - "AI-Generated or AI-Modified? User Reactions to Labeling AI Use in Social Media Posts (CHI EA 2025)"
-    - "Trust in AI Summary of User-Generated Content (Dissertation; AEJMC 2026)"
 
 - number: 2
   title: Algorithmic Systems & Society
@@ -54,4 +54,3 @@
     - name: LLM Accuracy in the Consumer User Journey
   selected:
     - "Shopping Smarter with AI? Evaluating Generative AI Platforms' Accuracy in Providing Promotional Information During Smartphone Launches (CHI EA 2026)"
-    - "Privacy Concerns in Mobile Technology: Can Interactivity Reduce Friction? (Computers in Human Behavior, 2025)"
