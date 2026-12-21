@@ -110,7 +110,7 @@ figure.shot{margin:14px 18px}
 figure.shot img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:8px}
 figure.shot a:hover img{border-color:var(--accent)}
 figure.shot figcaption{font-size:.82rem;color:var(--muted);margin-top:6px}
-.course > figure.shot{margin:20px 0 0}
+figure.shot.inline{margin:16px 0 0}
 
 .site-footer{border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;padding:24px 0}
 

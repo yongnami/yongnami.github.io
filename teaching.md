@@ -89,9 +89,9 @@ lang: ko
       <li>Students simulate a marketing performance analysis as it is done in industry: planning (hypothesis formation and A/B test design), running the experiment (extracting data via SQL), and analyzing the results (statistical tests).</li>
       <li>All SQL queries and the full data analysis process (in Excel) are submitted.</li>
     </ul>
+    <figure class="shot inline"><a href="{{ '/assets/img/teaching/mda_steps.png' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/img/teaching/mda_steps.png' | relative_url }}" alt="Seven steps of the team project" loading="lazy"></a><figcaption>Seven steps of the team project</figcaption></figure>
   </div>
 </div>
-<figure class="shot"><a href="{{ '/assets/img/teaching/mda_steps.png' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/img/teaching/mda_steps.png' | relative_url }}" alt="Seven steps of the team project" loading="lazy"></a><figcaption>Seven steps of the team project</figcaption></figure>
 
 
 <h3 class="sub-section">Student Team Projects 2026</h3>
