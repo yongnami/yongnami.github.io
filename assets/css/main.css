@@ -43,6 +43,26 @@ h2.section .en{font-family:var(--sans);font-size:.95rem;font-weight:400;color:va
 .home-body>p:first-child{margin-top:0}
 .home-body h2.section:first-of-type{margin-top:36px}
 
+.profile-tagline{font-size:.88rem;color:var(--accent);font-weight:500;line-height:1.45;margin:0 0 16px;padding-top:12px;border-top:1px solid var(--line)}
+
+/* research areas */
+.area-list{display:flex;flex-direction:column;gap:10px}
+.area-item{display:flex;gap:16px;align-items:flex-start;padding:14px 18px;border:1px solid var(--line);border-radius:10px;color:var(--ink);line-height:1.5}
+.area-item:hover{border-color:var(--accent);text-decoration:none}
+.area-num{font-family:var(--serif);font-size:1.5rem;color:var(--accent);line-height:1;min-width:34px}
+.research-question{font-family:var(--serif);font-size:1.3rem;color:var(--ink);font-style:italic;margin:8px 0 16px}
+.area{margin:40px 0;padding-top:28px;border-top:1px solid var(--line)}
+.area-head{display:flex;gap:18px;align-items:flex-start;margin-bottom:8px}
+.area-head .area-num{font-size:2.2rem}
+.area-title{font-family:var(--serif);font-weight:600;font-size:1.45rem;margin:0}
+.area-short{color:var(--muted);margin:2px 0 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 20px}
+.chip{background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:3px 12px;font-size:.83rem;font-weight:500}
+.area-cols{display:grid;grid-template-columns:1fr 1.4fr;gap:28px}
+.area-cols h4{margin:0 0 6px;font-size:.8rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.area-cols ul{margin:0;padding-left:1.1em;font-size:.93rem}
+.area-cols li{margin-bottom:4px}
+
 /* publications */
 .pubs{padding-left:0;list-style:none;margin:0}
 .pubs.numbered{padding-left:1.6em;list-style:decimal}
@@ -96,7 +116,7 @@ details.project>p{font-size:.95rem;color:#333a47}
   .profile{position:static;text-align:center}
   .avatar{margin:0 auto 16px;width:140px;height:140px}
   .profile-links{flex-direction:row;justify-content:center;flex-wrap:wrap;gap:14px}
-  .course-grid{grid-template-columns:1fr}
+  .course-grid,.area-cols{grid-template-columns:1fr}
   .timeline .row{grid-template-columns:1fr;gap:2px}
   main.wrap{padding-top:32px}
 }

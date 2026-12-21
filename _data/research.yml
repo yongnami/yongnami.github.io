@@ -1,12 +1,58 @@
-# Research projects, grouped by theme. Add or remove items freely.
-- theme: Human-AI Interaction
-  summary: How people evaluate, trust, and engage with content and answers produced by AI systems.
+# ============================================================
+#  Research areas — shown on the Research page and the home page.
+#  topics: short keyword chips
+#  projects: ongoing projects (name, optional description)
+#  selected: representative work (plain text, Markdown allowed)
+# ============================================================
+- number: 1
+  title: Human-AI Interaction & Psychology
+  short: How people perceive, trust, and respond to generative AI.
+  description: >-
+    As a communication scholar, I place human-AI interaction at the center of my work. I study
+    the psychological mechanisms behind trust in generative AI: how people judge the credibility
+    of AI-generated and AI-labeled content, how AI affordances such as memory or response
+    formatting shape user behavior, and why people adopt or resist AI.
+  topics: [Trust in Generative AI, AI Perception & Credibility, Human-AI Communication, AI Affordances & User Behavior, AI Adoption & Resistance]
   projects:
     - name: LLM Creativity
+  selected:
+    - "Do We Trust ChatGPT as much as Google Search and Wikipedia? (CHI EA 2024)"
+    - "AI-Generated or AI-Modified? User Reactions to Labeling AI Use in Social Media Posts (CHI EA 2025)"
+    - "Trust in AI Summary of User-Generated Content (Dissertation; AEJMC 2026)"
+
+- number: 2
+  title: Algorithmic Systems & Society
+  short: How AI reproduces human bias and reshapes information environments.
+  description: >-
+    I treat AI not as a neutral tool but as a sociotechnical system that can reproduce the values
+    and biases of the society that built it. Using computational auditing methods, such as
+    systematically collecting model responses through APIs, I examine whether large language
+    models replicate human biases, and how AI-mediated information environments affect what
+    people see, believe, and decide.
+  topics: [Algorithmic Bias, Computational AI Auditing, AI-Mediated Information Environments, Algorithmic Gatekeeping, Misinformation]
+  projects:
     - name: LLM Bias
     - name: AI News Engagement
-- theme: Consumer Psychology
-  summary: How AI-powered tools reshape consumer information search, persuasion, and decision making.
+  selected:
+    - "Are AI Decisions Driven by Emotions? Replicating Affect-Driven Bias in Large Language Models (AEJMC 2026)"
+    - "Flagged but Fooled? Rethinking Misinformation Inoculation on Short-Form Video Apps (Cyberpsychology, Behavior, and Social Networking, 2026)"
+    - "Too Good to be False: How Photorealism Promotes Susceptibility to Misinformation (CHI EA 2025)"
+
+- number: 3
+  title: AI-Mediated Marketing & Digital Markets
+  short: How generative AI changes the way brands reach consumers.
+  description: >-
+    Drawing on more than a decade as an engineer and data marketer at Samsung Electronics, I study
+    how generative AI is becoming a new gatekeeper between brands and consumers. My work on
+    generative engine optimization (GEO) asks which products and brands AI recommends, when, and
+    under what conditions, and what this means for launch strategy and market competition. This
+    line of research grew out of a goal to bridge industry, which sees GEO as a marketing
+    performance lever, and academia, which sees it as a question of algorithmic selection and
+    visibility.
+  topics: [Generative Engine Optimization (GEO), AI Product Recommendation, Brand Visibility in AI Search, Data-Driven Marketing, AI & Consumer Decision-Making]
   projects:
-    - name: AEO (Answer Engine Optimization)
-    - name: LLM Accuracy in Consumer User Journey
+    - name: AEO / GEO (Answer & Generative Engine Optimization)
+    - name: LLM Accuracy in the Consumer User Journey
+  selected:
+    - "Shopping Smarter with AI? Evaluating Generative AI Platforms' Accuracy in Providing Promotional Information During Smartphone Launches (CHI EA 2026)"
+    - "Privacy Concerns in Mobile Technology: Can Interactivity Reduce Friction? (Computers in Human Behavior, 2025)"

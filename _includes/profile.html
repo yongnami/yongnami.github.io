@@ -8,6 +8,7 @@
   {% if site.name_ko != "" %}<p class="profile-name-ko">{{ site.name_ko }}</p>{% endif %}
   <p class="profile-role">{{ site.position }}<br>
     <a href="{{ site.affiliation_url }}">{{ site.affiliation }}</a></p>
+  {% if site.tagline %}<p class="profile-tagline">{{ site.tagline }}</p>{% endif %}
   <ul class="profile-links">
     {% if site.email != "" %}<li><a href="mailto:{{ site.email }}">Email</a></li>{% endif %}
     {% if site.google_scholar != "" %}<li><a href="{{ site.google_scholar }}">Google Scholar</a></li>{% endif %}
