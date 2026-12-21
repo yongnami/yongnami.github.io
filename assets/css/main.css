@@ -1,8 +1,9 @@
 :root{
   --ink:#1c2230; --muted:#5d6675; --line:#e4e7ec; --bg:#ffffff; --soft:#f6f7f9;
   --accent:#1f4e8c; --accent-soft:#e8eef7;
-  --serif:"Source Serif 4", Georgia, serif;
-  --sans:Inter, "Noto Sans KR", -apple-system, "Segoe UI", sans-serif;
+  --serif:"Source Serif 4", Georgia, "Pretendard Variable", Pretendard, sans-serif;
+  --sans:Inter, "Pretendard Variable", Pretendard, -apple-system, "Segoe UI", sans-serif;
+  --kr:"Pretendard Variable", Pretendard, Inter, sans-serif;
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -25,6 +26,7 @@ main.wrap{padding-top:48px;padding-bottom:72px}
 .page-title{font-family:var(--serif);font-weight:600;font-size:2.1rem;margin:0 0 12px;letter-spacing:-.01em}
 .lead{color:var(--muted);font-size:1.05rem;margin:0 0 8px}
 h2.section{font-family:var(--serif);font-weight:600;font-size:1.35rem;margin:44px 0 16px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.course h2.section{font-family:var(--kr);font-weight:700;letter-spacing:-.02em;font-size:1.4rem}
 h2.section .en{font-family:var(--sans);font-size:.95rem;font-weight:400;color:var(--muted);margin-left:8px}
 .sub-section{font-size:1rem;font-weight:600;margin:32px 0 12px;color:var(--ink)}
 .muted{color:var(--muted)} .small{font-size:.88rem}
