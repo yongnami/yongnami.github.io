@@ -27,7 +27,7 @@ cv_pdf: ""          # e.g. /assets/cv.pdf
 nav:
   - title: About
     url: /
-  - title: Research Interest
+  - title: Research
     url: /research/
   - title: Publications
     url: /publications/

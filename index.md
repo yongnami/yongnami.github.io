@@ -9,7 +9,7 @@ title: About
 
 **Yongnam Jung** is an Assistant Professor at Soongsil University and a communication scholar whose research examines the evolving relationship between humans, artificial intelligence, and digital markets. Her work focuses on three interconnected areas: **Human-AI Interaction, Algorithmic Systems, and AI-Mediated Markets**. She investigates how people perceive and trust generative AI, how AI systems reproduce and amplify human biases, and how AI-driven information environments transform the visibility and recommendation of products and brands.
 
-Before pursuing her academic career, she spent more than ten years at **Samsung Electronics** in roles spanning system software engineering, technology alliances, big data, and marketing, leading projects in customer analytics and data-driven campaign evaluation across Korea and the United States. She received her Ph.D. in Mass Communication from **Pennsylvania State University**, where she studied under Dr. S. Shyam Sundar.
+Before pursuing her academic career, she spent more than ten years at **Samsung Electronics** in roles spanning system software engineering, technology alliances, big data, and marketing, leading projects in customer analytics and data-driven campaign evaluation across Korea and the United States. She received her Ph.D. in Mass Communication from **Pennsylvania State University**, where she studied under Dr. S. Shyam Sundar, her M.A. in Advertising and Public Relations from the **University of Texas at Austin**, and her B.S. in Information Electronics Engineering from **Ewha Womans University**.
 
 <h2 class="section">Research Areas</h2>
 

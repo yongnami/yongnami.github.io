@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Research Interest
+title: Research
 permalink: /research/
 ---
 <p class="lead research-question">How does AI reshape human behavior, information environments, and markets?</p>
