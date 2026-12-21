@@ -105,6 +105,12 @@ details.project>p,details.project>.finding{margin:14px 18px}
 details.project>p{font-size:.95rem;color:#333a47}
 .finding{background:var(--soft);border-left:3px solid var(--accent);padding:12px 14px;border-radius:0 6px 6px 0;font-size:.93rem}
 .emoji{font-size:1.2rem}
+.team{font-size:.8rem;font-weight:500;color:var(--accent);background:var(--accent-soft);border-radius:999px;padding:1px 10px;margin-left:6px;white-space:nowrap}
+figure.shot{margin:14px 18px}
+figure.shot img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:8px}
+figure.shot a:hover img{border-color:var(--accent)}
+figure.shot figcaption{font-size:.82rem;color:var(--muted);margin-top:6px}
+.course > figure.shot{margin:20px 0 0}
 
 .site-footer{border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;padding:24px 0}
 
